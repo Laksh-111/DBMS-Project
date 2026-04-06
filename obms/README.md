@@ -176,7 +176,7 @@ PAYMENT     (payment_id PK, order_id FK UNIQUE, amount, payment_method, payment_
 SALES       (sale_id PK, payment_id FK UNIQUE, sale_date, total_amount)
 ```
 
-All tables satisfy **1NF, 2NF, and 3NF** as analysed in the System Design Document.
+
 
 ---
 
